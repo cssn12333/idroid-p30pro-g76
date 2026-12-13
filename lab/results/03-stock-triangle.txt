@@ -1,0 +1,6 @@
+Mode triangle, Vulkan 1.0, path system
+Physical device Mali-G76 vendor=0x13b5 device=0x72110000 API=1.1.97
+Compiling flat triangle
+Submitting single batch
+Readback 64x64 red=1152 blue=2944 expected_red=1152 mismatches=0
+RESULT PASS (triangle)

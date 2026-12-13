@@ -1,0 +1,20 @@
+diff --git a/crates/metal2vulkan-runtime/src/floor.rs b/crates/metal2vulkan-runtime/src/floor.rs
+index 7a011f1..4531be7 100644
+--- a/crates/metal2vulkan-runtime/src/floor.rs
++++ b/crates/metal2vulkan-runtime/src/floor.rs
+@@ -1667,7 +1667,14 @@ pub(crate) fn decide_under(device: &Queried, small: bool) -> Result<Capabilities
+     }
+     for (name, value, needed) in limits(device) {
+         let needed = if small && name.starts_with("maxComputeWorkGroup") {
+-            needed.min(SMALL_WORKGROUP)
++            let small_probe_limit = if std::env::var_os("IDROID_G76_PROBE_384").is_some() {
++                // Lab-only device admission test. Never change Vulkan's reported limits.
++                // Dispatch validation and device limits remain in force.
++                384
++            } else {
++                SMALL_WORKGROUP
++            };
++            needed.min(small_probe_limit)
+         } else {
+             needed
+         };

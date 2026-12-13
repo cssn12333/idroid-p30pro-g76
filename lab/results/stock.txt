@@ -1,0 +1,77 @@
+backend=system
+loaded=1
+vkCreateInstance=0
+enum=0 devices=1
+name=Mali-G76
+api=1.1.97
+maxComputeWorkGroupInvocations=384
+maxComputeWorkGroupSize=384,384,384
+subgroupSize=8 stages=0x30 ops=0x1
+maxColorAttachments=8
+maxFragmentOutputAttachments=8
+timestampComputeAndGraphics=0
+shaderInt64=0
+shaderSampledImageArrayDynamicIndexing=1
+shaderStorageImageArrayDynamicIndexing=1
+shaderStorageImageWriteWithoutFormat=1
+shaderStorageImageExtendedFormats=1
+samplerAnisotropy=1
+shaderImageGatherExtended=1
+shaderInt16=1
+independentBlend=1
+fragmentStoresAndAtomics=1
+logicOp=0
+fullDrawIndexUint32=1
+imageCubeArray=1
+depthBiasClamp=1
+drawIndirectFirstInstance=1
+depthClamp=0
+shaderClipDistance=0
+tessellationShader=1
+shaderTessellationAndGeometryPointSize=0
+multiViewport=0
+dualSrcBlend=0
+sampleRateShading=1
+vertexPipelineStoresAndAtomics=0
+occlusionQueryPrecise=1
+blend.R32_SFLOAT=0 optimal=0xdc83
+blend.RGBA16F=1 optimal=0x6dd83
+blend.BGRA8=1 optimal=0x6dd81
+blend.RGBA8=1 optimal=0x6dd83
+extensionCount=35
+extension=VK_KHR_incremental_present
+extension=VK_KHR_shared_presentable_image
+extension=VK_GOOGLE_display_timing
+extension=VK_KHR_16bit_storage
+extension=VK_KHR_8bit_storage
+extension=VK_KHR_bind_memory2
+extension=VK_KHR_create_renderpass2
+extension=VK_KHR_dedicated_allocation
+extension=VK_KHR_depth_stencil_resolve
+extension=VK_KHR_descriptor_update_template
+extension=VK_KHR_driver_properties
+extension=VK_KHR_external_fence
+extension=VK_KHR_external_fence_fd
+extension=VK_KHR_external_memory
+extension=VK_KHR_external_semaphore
+extension=VK_KHR_external_semaphore_fd
+extension=VK_KHR_get_memory_requirements2
+extension=VK_KHR_image_format_list
+extension=VK_KHR_maintenance1
+extension=VK_KHR_maintenance2
+extension=VK_KHR_maintenance3
+extension=VK_KHR_multiview
+extension=VK_KHR_relaxed_block_layout
+extension=VK_KHR_sampler_mirror_clamp_to_edge
+extension=VK_KHR_sampler_ycbcr_conversion
+extension=VK_KHR_shader_draw_parameters
+extension=VK_KHR_shader_float16_int8
+extension=VK_KHR_storage_buffer_storage_class
+extension=VK_KHR_variable_pointers
+extension=VK_EXT_global_priority
+extension=VK_EXT_queue_family_foreign
+extension=VK_KHR_device_group
+extension=VK_ANDROID_external_memory_android_hardware_buffer
+extension=VK_KHR_swapchain
+extension=VK_HUAWEI_prerotation
+completed=1

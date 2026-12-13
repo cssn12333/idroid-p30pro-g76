@@ -1,0 +1,12 @@
+* -text
+*.ps1 diff
+*.py diff
+*.md diff
+*.patch diff
+*.c diff
+*.h diff
+*.sf diff
+*.frames diff
+*.txt diff
+*.json diff
+*.csv diff

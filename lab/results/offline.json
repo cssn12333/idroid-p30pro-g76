@@ -1,0 +1,300 @@
+{
+  "compatibility": "not_verified",
+  "unchecked": [
+    "Portability subset, descriptor limits, subgroup operations, queue families and memory types",
+    "Instance extensions, format/usage matrix, VkDevice creation, imports, synchronization and rendering",
+    "Metal translation including Layer, indirect and size-sensitive dispatches; guest correctness",
+    "Android API 29 host ABI, driver selection, small-floor activation and end-to-end iDroid GPU use"
+  ],
+  "panvk": {
+    "backend": "panvk",
+    "name": "Mali-G76 MC10",
+    "driver": "panvk / PanVK-kbase soulexit 1.0.004 (Mesa 27.0.0-devel (git-c99ebca8a1)) id=20",
+    "api": "1.3.368",
+    "maxComputeWorkGroupInvocations": "384",
+    "maxComputeWorkGroupSize": "384,384,384",
+    "shaderOutputLayer": "0",
+    "storageBuffer16BitAccess": "1",
+    "shaderFloat16": "0",
+    "profiles": {
+      "full_1024": {
+        "status": "blocked",
+        "blockers": [
+          "shaderOutputLayer=0 < 1",
+          "maxComputeWorkGroupInvocations=384 < 1024",
+          "maxComputeWorkGroupSize[0]=384 < 1024",
+          "maxComputeWorkGroupSize[1]=384 < 1024"
+        ],
+        "unmeasured": [
+          "largePoints",
+          "hostQueryReset",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      },
+      "bde0c02_small_512": {
+        "status": "blocked",
+        "blockers": [
+          "maxComputeWorkGroupInvocations=384 < 512",
+          "maxComputeWorkGroupSize[0]=384 < 512",
+          "maxComputeWorkGroupSize[1]=384 < 512"
+        ],
+        "unmeasured": [
+          "largePoints",
+          "hostQueryReset",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      },
+      "58d0b3e_small_512": {
+        "status": "blocked",
+        "blockers": [
+          "maxComputeWorkGroupInvocations=384 < 512",
+          "maxComputeWorkGroupSize[0]=384 < 512",
+          "maxComputeWorkGroupSize[1]=384 < 512"
+        ],
+        "unmeasured": [
+          "largePoints",
+          "hostQueryReset",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      },
+      "hypothetical_58d0b3e_small_384": {
+        "status": "incomplete",
+        "blockers": [],
+        "unmeasured": [
+          "largePoints",
+          "hostQueryReset",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      }
+    }
+  },
+  "stock": {
+    "backend": "system",
+    "name": "Mali-G76",
+    "driver": null,
+    "api": "1.1.97",
+    "maxComputeWorkGroupInvocations": "384",
+    "maxComputeWorkGroupSize": "384,384,384",
+    "shaderOutputLayer": null,
+    "storageBuffer16BitAccess": null,
+    "shaderFloat16": null,
+    "profiles": {
+      "full_1024": {
+        "status": "blocked",
+        "blockers": [
+          "api=1.1.97 < 1.3",
+          "shaderInt64=0 < 1",
+          "depthClamp=0 < 1",
+          "timestampComputeAndGraphics=0 < 1",
+          "VK_EXT_line_rasterization=0 < 1",
+          "maxComputeWorkGroupInvocations=384 < 1024",
+          "maxComputeWorkGroupSize[0]=384 < 1024",
+          "maxComputeWorkGroupSize[1]=384 < 1024"
+        ],
+        "unmeasured": [
+          "bufferDeviceAddress",
+          "runtimeDescriptorArray",
+          "descriptorBindingPartiallyBound",
+          "descriptorBindingUpdateUnusedWhilePending",
+          "descriptorBindingSampledImageUpdateAfterBind",
+          "descriptorBindingStorageImageUpdateAfterBind",
+          "shaderSampledImageArrayNonUniformIndexing",
+          "shaderStorageImageArrayNonUniformIndexing",
+          "descriptorBindingUniformTexelBufferUpdateAfterBind",
+          "descriptorBindingStorageTexelBufferUpdateAfterBind",
+          "shaderUniformTexelBufferArrayDynamicIndexing",
+          "shaderStorageTexelBufferArrayDynamicIndexing",
+          "shaderUniformTexelBufferArrayNonUniformIndexing",
+          "shaderStorageTexelBufferArrayNonUniformIndexing",
+          "samplerMirrorClampToEdge",
+          "shaderInt8",
+          "scalarBlockLayout",
+          "uniformBufferStandardLayout",
+          "vulkanMemoryModel",
+          "vulkanMemoryModelDeviceScope",
+          "subgroupSizeControl",
+          "computeFullSubgroups",
+          "robustImageAccess",
+          "bresenhamLines",
+          "largePoints",
+          "multiview",
+          "shaderDrawParameters",
+          "shaderSubgroupExtendedTypes",
+          "shaderDemoteToHelperInvocation",
+          "shaderTerminateInvocation",
+          "shaderZeroInitializeWorkgroupMemory",
+          "timelineSemaphore",
+          "hostQueryReset",
+          "synchronization2",
+          "maintenance4",
+          "dynamicRendering",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations",
+          "shaderOutputLayer",
+          "storageBuffer16BitAccess"
+        ]
+      },
+      "bde0c02_small_512": {
+        "status": "blocked",
+        "blockers": [
+          "api=1.1.97 < 1.3",
+          "shaderInt64=0 < 1",
+          "depthClamp=0 < 1",
+          "timestampComputeAndGraphics=0 < 1",
+          "VK_EXT_line_rasterization=0 < 1",
+          "maxComputeWorkGroupInvocations=384 < 512",
+          "maxComputeWorkGroupSize[0]=384 < 512",
+          "maxComputeWorkGroupSize[1]=384 < 512"
+        ],
+        "unmeasured": [
+          "bufferDeviceAddress",
+          "runtimeDescriptorArray",
+          "descriptorBindingPartiallyBound",
+          "descriptorBindingUpdateUnusedWhilePending",
+          "descriptorBindingSampledImageUpdateAfterBind",
+          "descriptorBindingStorageImageUpdateAfterBind",
+          "shaderSampledImageArrayNonUniformIndexing",
+          "shaderStorageImageArrayNonUniformIndexing",
+          "descriptorBindingUniformTexelBufferUpdateAfterBind",
+          "descriptorBindingStorageTexelBufferUpdateAfterBind",
+          "shaderUniformTexelBufferArrayDynamicIndexing",
+          "shaderStorageTexelBufferArrayDynamicIndexing",
+          "shaderUniformTexelBufferArrayNonUniformIndexing",
+          "shaderStorageTexelBufferArrayNonUniformIndexing",
+          "samplerMirrorClampToEdge",
+          "shaderInt8",
+          "scalarBlockLayout",
+          "uniformBufferStandardLayout",
+          "vulkanMemoryModel",
+          "vulkanMemoryModelDeviceScope",
+          "subgroupSizeControl",
+          "computeFullSubgroups",
+          "robustImageAccess",
+          "bresenhamLines",
+          "largePoints",
+          "multiview",
+          "shaderDrawParameters",
+          "shaderSubgroupExtendedTypes",
+          "shaderDemoteToHelperInvocation",
+          "shaderTerminateInvocation",
+          "shaderZeroInitializeWorkgroupMemory",
+          "timelineSemaphore",
+          "hostQueryReset",
+          "synchronization2",
+          "maintenance4",
+          "dynamicRendering",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations",
+          "storageBuffer16BitAccess"
+        ]
+      },
+      "58d0b3e_small_512": {
+        "status": "blocked",
+        "blockers": [
+          "api=1.1.97 < 1.3",
+          "shaderInt64=0 < 1",
+          "depthClamp=0 < 1",
+          "timestampComputeAndGraphics=0 < 1",
+          "VK_EXT_line_rasterization=0 < 1",
+          "maxComputeWorkGroupInvocations=384 < 512",
+          "maxComputeWorkGroupSize[0]=384 < 512",
+          "maxComputeWorkGroupSize[1]=384 < 512"
+        ],
+        "unmeasured": [
+          "bufferDeviceAddress",
+          "runtimeDescriptorArray",
+          "descriptorBindingPartiallyBound",
+          "descriptorBindingUpdateUnusedWhilePending",
+          "descriptorBindingSampledImageUpdateAfterBind",
+          "descriptorBindingStorageImageUpdateAfterBind",
+          "shaderSampledImageArrayNonUniformIndexing",
+          "shaderStorageImageArrayNonUniformIndexing",
+          "descriptorBindingUniformTexelBufferUpdateAfterBind",
+          "descriptorBindingStorageTexelBufferUpdateAfterBind",
+          "shaderUniformTexelBufferArrayDynamicIndexing",
+          "shaderStorageTexelBufferArrayDynamicIndexing",
+          "shaderUniformTexelBufferArrayNonUniformIndexing",
+          "shaderStorageTexelBufferArrayNonUniformIndexing",
+          "samplerMirrorClampToEdge",
+          "shaderInt8",
+          "scalarBlockLayout",
+          "uniformBufferStandardLayout",
+          "vulkanMemoryModel",
+          "vulkanMemoryModelDeviceScope",
+          "subgroupSizeControl",
+          "computeFullSubgroups",
+          "robustImageAccess",
+          "bresenhamLines",
+          "largePoints",
+          "multiview",
+          "shaderDrawParameters",
+          "shaderSubgroupExtendedTypes",
+          "shaderDemoteToHelperInvocation",
+          "shaderTerminateInvocation",
+          "shaderZeroInitializeWorkgroupMemory",
+          "timelineSemaphore",
+          "hostQueryReset",
+          "synchronization2",
+          "maintenance4",
+          "dynamicRendering",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      },
+      "hypothetical_58d0b3e_small_384": {
+        "status": "blocked",
+        "blockers": [
+          "api=1.1.97 < 1.3",
+          "shaderInt64=0 < 1",
+          "depthClamp=0 < 1",
+          "timestampComputeAndGraphics=0 < 1",
+          "VK_EXT_line_rasterization=0 < 1"
+        ],
+        "unmeasured": [
+          "bufferDeviceAddress",
+          "runtimeDescriptorArray",
+          "descriptorBindingPartiallyBound",
+          "descriptorBindingUpdateUnusedWhilePending",
+          "descriptorBindingSampledImageUpdateAfterBind",
+          "descriptorBindingStorageImageUpdateAfterBind",
+          "shaderSampledImageArrayNonUniformIndexing",
+          "shaderStorageImageArrayNonUniformIndexing",
+          "descriptorBindingUniformTexelBufferUpdateAfterBind",
+          "descriptorBindingStorageTexelBufferUpdateAfterBind",
+          "shaderUniformTexelBufferArrayDynamicIndexing",
+          "shaderStorageTexelBufferArrayDynamicIndexing",
+          "shaderUniformTexelBufferArrayNonUniformIndexing",
+          "shaderStorageTexelBufferArrayNonUniformIndexing",
+          "samplerMirrorClampToEdge",
+          "shaderInt8",
+          "scalarBlockLayout",
+          "uniformBufferStandardLayout",
+          "vulkanMemoryModel",
+          "vulkanMemoryModelDeviceScope",
+          "subgroupSizeControl",
+          "computeFullSubgroups",
+          "robustImageAccess",
+          "bresenhamLines",
+          "largePoints",
+          "multiview",
+          "shaderDrawParameters",
+          "shaderSubgroupExtendedTypes",
+          "shaderDemoteToHelperInvocation",
+          "shaderTerminateInvocation",
+          "shaderZeroInitializeWorkgroupMemory",
+          "timelineSemaphore",
+          "hostQueryReset",
+          "synchronization2",
+          "maintenance4",
+          "dynamicRendering",
+          "pipelineCreationCacheControl",
+          "standardSampleLocations"
+        ]
+      }
+    }
+  }
+}

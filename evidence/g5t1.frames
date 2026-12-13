@@ -1,0 +1,4 @@
+frames: 11 swaps in 1051 ms; behind others 20 ms, for the picture 42 ms each (longest 84); 100+20 100+20 99+20 101+21 96+21 102+21 67+29 92+80 <19+145 <62+160 <84+152
+frames: 16 swaps in 1041 ms; behind others 60 ms, for the picture 64 ms each (longest 74); <77+148 <76+137 <73+127 <65+120 <63+116 <59+132 <59+138 <74+127 <68+120 <62+121 <58+120 <64+124 <57+136 <68+141 <137+76 <9+124
+frames: 19 swaps in 1052 ms; behind others 50 ms, for the picture 54 ms each (longest 65); <69+104 <56+98 109+65 <13+106 <53+110 <54+111 <57+107 <54+106 <54+109 <53+112 <57+109 <56+111 <54+111 <58+107 <54+115 <56+110 <61+97 <50+95 <48+110
+frames: 18 swaps in 1012 ms; behind others 47 ms, for the picture 55 ms each (longest 66); <48+125 <64+119 <63+110 <59+105 <52+111 <85+88 <30+115 <59+116 <57+120 <117+69 <9+118 <60+102 <59+90 <43+93 <48+91 98+62 <10+107 <53+108

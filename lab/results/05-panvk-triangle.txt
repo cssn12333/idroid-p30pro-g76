@@ -1,0 +1,8 @@
+Mode triangle, Vulkan 1.0, path <app-lib>/libvulkan_panfrost.so
+ICD interface 5
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+Physical device Mali-G76 MC10 vendor=0x13b5 device=0x72110000 API=1.3.368
+Compiling flat triangle
+Submitting single batch
+Readback 64x64 red=1152 blue=2944 expected_red=1152 mismatches=0
+RESULT PASS (triangle)

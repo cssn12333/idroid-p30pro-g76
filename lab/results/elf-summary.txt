@@ -1,0 +1,25 @@
+iDroid-58d0b3e.apk + vktest arm64-v8a   |   ELF64 AArch64
+Compared ELF dynamic imports with AOSP android-10.0.0_r1 arm64 symbol maps and bundled GPU exports.
+Missing GLOBAL blocks stock API 29 loading. An unresolved WEAK symbol alone need not block loading.
+
+libgpuhost.so  imports: 166 GLOBAL, 1 WEAK
+  NEEDED: libreims_vgpu.so, libmediandk.so, libnativewindow.so, libandroid.so, libm.so, libdl.so, libc.so
+  GLOBAL missing: pthread_cond_clockwait@LIBC_R (libc.so)
+  WEAK missing: memfd_create@LIBC_R (libc.so)
+
+libreims_vgpu.so  imports: 120 GLOBAL, 2 WEAK
+  NEEDED: libnativewindow.so, libdl.so, libm.so, libc.so
+  GLOBAL missing: memfd_create@LIBC_R (libc.so)
+
+libreims_vgpu_compile.so  imports: 81 GLOBAL, 2 WEAK
+  NEEDED: libdl.so, libc.so
+  No missing direct imports detected.
+
+libvulkan_panfrost.so  imports: 257 GLOBAL, 0 WEAK
+  NEEDED: liblog.so, libnativewindow.so, libsync.so, libm.so, libz.so, libdl.so, libc.so
+  No missing direct imports detected.
+  GLOBAL AHardwareBuffer_getNativeHandle present in libnativewindow.so map but marked VNDK, verify on target.
+
+LIBC_R was added in Android 11 (API 30). See https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/libc.map.txt#1483
+PanVK exports HMI, vk_icdGetInstanceProcAddr, vk_icdGetPhysicalDeviceProcAddr and vk_icdNegotiateLoaderICDInterfaceVersion.
+Scope: static import names and symbol versions only. No dlopen, device, GPU or rendering tests.

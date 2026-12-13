@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.local.p30vkcheck" android:versionCode="1" android:versionName="1">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="33"/>
+    <application android:label="P30 Vulkan 能力检测" android:allowBackup="false" android:debuggable="true" android:extractNativeLibs="true" />
+    <instrumentation android:name=".Probe" android:targetPackage="dev.local.p30vkcheck" android:label="Vulkan query" />
+</manifest>

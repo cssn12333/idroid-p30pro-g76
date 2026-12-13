@@ -1,0 +1,6 @@
+PASS cond attr=0 wait=1 timeout, signal, null timeout, errors
+PASS cond attr=1 wait=0 timeout, signal, null timeout, errors
+PASS cond attr=0 wait=0 timeout, signal, null timeout, errors
+PASS cond attr=1 wait=1 timeout, signal, null timeout, errors
+PASS memfd read/write, close-on-exec, invalid flags
+PASS api29_compat

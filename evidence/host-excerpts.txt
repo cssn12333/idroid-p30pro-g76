@@ -1,0 +1,142 @@
+=== g1 ===
+g76-probe: PanVK ICD interface 5, entry point available
+gpu-host: wire 3, region 1024 MiB, features 0x35a0b7bb9fffba87 ext 0x2d, taken 0x4000000, device info version 3
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: SIGTERM: quiescing, then exiting
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: quiesced (not clean)
+=== g2 ===
+g76-probe: PanVK ICD interface 5, entry point available
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: wire 3, region 1024 MiB, features 0x35a8b7bb9fffba87 ext 0x2d, taken 0x4000000, device info version 3
+gpu-host: the display: the app shows it
+gpu-host: client 1 opened (25689 backboardd)
+gpu-host: client 1: context 1 at unit 0 (1 units)
+gpu-host: client 2 opened (26353 cameracaptured)
+gpu-host: client 2: context 2 at unit 1 (1 units)
+gpu-host: client 3 opened (25681 SpringBoard)
+gpu-host: client 3: context 4 at unit 2 (1 units)
+gpu-host: client 4: context 5 at unit 3 (1 units)
+gpu-host: SIGTERM: quiescing, then exiting
+reims-vgpu: the rt platform's device on Mali-G76 MC10 (13b5:72110000) was lost at vkGetSemaphoreCounterValue (ERROR_DEVICE_LOST), with 3 command buffers committed and not complete: every command buffer fails from here on, and nothing makes the device again (rt-device-lost)
+reims-vgpu: the rt platform's device on Mali-G76 MC10 (13b5:72110000), at its loss, had 3 command buffers committed and not complete, the oldest committed first: the guest's command buffer 0x20000000175 of context 2, committed at 1797183270.722799 s since 1970 (73.486329 s before the loss), its encoders (1): compute; the guest's command buffer 0x200000001ef of context 2, committed at 1797183270.849648 s since 1970 (73.359481 s before the loss), its encoders (1): blit; the guest's command buffer 0x40000000022 of context 4, committed at 1797183273.623535 s since 1970 (70.585594 s before the loss), its encoders (1): blit
+reims-vgpu: rt-diag pipelines: 11 created; finished 10 (237.1 ms); first-use waits 1 (10.5 ms, longest 10.5 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 1 (10.5 ms, longest 10.5 ms); made ahead 1 (29.1 ms)
+gpu-host: quiesced (not clean)
+=== g3 ===
+g76-probe: PanVK ICD interface 5, entry point available
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: wire 3, region 1024 MiB, features 0x35a0b7bb9fffba87 ext 0x2d, taken 0x4000000, device info version 3
+gpu-host: client 1 opened (27987 backboardd)
+gpu-host: client 1: context 1 at unit 0 (1 units)
+gpu-host: client 2 opened (27979 SpringBoard)
+gpu-host: client 2: context 3 at unit 1 (1 units)
+gpu-host: client 3: context 4 at unit 2 (1 units)
+gpu-host: client 4: context 5 at unit 3 (1 units)
+gpu-host: client 5 opened (29998 SBRendererServi)
+gpu-host: client 5: context 6 at unit 4 (1 units)
+gpu-host: rec 29998 SBRendererServi: seq 1 scheduled at 5931056.82
+gpu-host: rec 29998 SBRendererServi: seq 2 scheduled at 5931151.08
+gpu-host: rec 29998 SBRendererServi: seq 3 scheduled at 5931193.45
+gpu-host: rec 29998 SBRendererServi: seq 4 scheduled at 5931224.49
+gpu-host: rec 29998 SBRendererServi: seq 5 scheduled at 5931247.10
+gpu-host: rec 29998 SBRendererServi: seq 6 scheduled at 5931247.13
+gpu-host: rec 29998 SBRendererServi: seq 7 scheduled at 5931247.83
+gpu-host: client 6: context 7 at unit 5 (1 units)
+gpu-host: surface 2: a CPU lock goes on with a command buffer that writes it not complete after 5 s
+gpu-host: SIGTERM: quiescing, then exiting
+reims-vgpu: rt-diag pipelines: 62 created; finished 51 (1347.5 ms); first-use waits 9 (361.1 ms, longest 120.6 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 3 (0.2 ms, longest 0.1 ms), of an unfinished main pipeline 4 (360.9 ms, longest 120.6 ms); made ahead 6 (476.5 ms)
+gpu-host: quiesced (not clean)
+gpu-host: cb 27987 backboardd: seq 2 from 782.2 ms ran 25.6 ms: wait(10000000066,0) R1170x2532/CS:3d signal(10000000066,1) ask (1184 bytes)
+gpu-host: cb 27987 backboardd: seq 3 from 2025.5 ms ran 25.4 ms: wait(10000000049,2) R1170x2532/LS:3d signal(10000000049,3) ask (1184 bytes)
+gpu-host: cb 27987 backboardd: seq 4 from 7554.8 ms ran 25.5 ms: wait(10000000066,2) R1170x2532/LS:3d signal(10000000066,3) ask (1184 bytes)
+gpu-host: cb 27987 backboardd: seq 5 from 27874.3 ms ran 7.6 ms: R1170x2532/CS:1d ask (792 bytes)
+=== g4 ===
+g76-probe: PanVK ICD interface 5, entry point available
+gpu-host: wire 3, region 1024 MiB, features 0x35a0b7bb9fffba87 ext 0x2d, taken 0x4000000, device info version 3
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: client 1 opened (30724 backboardd)
+gpu-host: client 1: context 1 at unit 0 (1 units)
+gpu-host: client 2 opened (30716 SpringBoard)
+gpu-host: client 2: context 3 at unit 1 (1 units)
+gpu-host: client 3: context 4 at unit 2 (1 units)
+gpu-host: client 4: context 5 at unit 3 (1 units)
+gpu-host: client 5: context 6 at unit 4 (1 units)
+gpu-host: SIGTERM: quiescing, then exiting
+reims-vgpu: rt-diag pipelines: 75 created; finished 70 (248.3 ms); first-use waits 5 (0.1 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 3 (0.1 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: quiesced (not clean)
+gpu-host: cb 30724 backboardd: seq 2 from 1012.6 ms ran 27.0 ms: wait(10000000066,0) R1170x2532/CS:3d signal(10000000066,1) ask (1184 bytes)
+gpu-host: cb 30724 backboardd: seq 3 from 2072.1 ms ran 25.5 ms: wait(10000000049,2) R1170x2532/LS:3d signal(10000000049,3) ask (1184 bytes)
+gpu-host: cb 30724 backboardd: seq 4 from 9050.0 ms ran 25.6 ms: wait(10000000066,2) R1170x2532/LS:3d signal(10000000066,3) ask (1184 bytes)
+gpu-host: cb 30724 backboardd: seq 5 from 32602.5 ms ran 37.2 ms: wait(10000000049,4) R1170x2532/LS:6d signal(10000000049,5) ask (1464 bytes)
+gpu-host: the GPU: 30724 backboardd: 22 command buffers in 1.02 s, 740.0 ms of the GPU's time (longest 80.6); posted 22 (159 KiB): 27 render passes, 1033 draws, 11 blit and 1 compute encoders, 1 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 19 completions over a 1.0 s window, the GPU ran 965.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 0 ms
+gpu-host: the GPU: 30724 backboardd: 19 command buffers in 1.05 s, 965.4 ms of the GPU's time (longest 66.1); posted 19 (310 KiB): 109 render passes, 1814 draws, 1 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 20 completions over a 1.0 s window, the GPU ran 907.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 13 ms, p99 20 ms, max 20 ms, mean 1 ms
+gpu-host: the GPU: 30724 backboardd: 21 command buffers in 1.07 s, 962.8 ms of the GPU's time (longest 76.7); posted 21 (273 KiB): 62 render passes, 1730 draws, 3 blit and 8 compute encoders, 8 dispatches
+gpu-host: the GPU: 30724 backboardd: 34 command buffers in 1.02 s, 593.8 ms of the GPU's time (longest 53.9); posted 33 (181 KiB): 54 render passes, 1048 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the GPU: 30724 backboardd: 17 command buffers in 1.01 s, 750.3 ms of the GPU's time (longest 82.6); posted 18 (211 KiB): 63 render passes, 1261 draws, 0 blit and 3 compute encoders, 3 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 20 completions over a 1.0 s window, the GPU ran 977.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 30724 backboardd: 24 command buffers in 1.00 s, 936.7 ms of the GPU's time (longest 53.9); posted 24 (348 KiB): 102 render passes, 2097 draws, 2 blit and 5 compute encoders, 5 dispatches
+gpu-host: the GPU: 30724 backboardd: 21 command buffers in 1.03 s, 905.9 ms of the GPU's time (longest 57.8); posted 21 (299 KiB): 70 render passes, 1893 draws, 1 blit and 11 compute encoders, 11 dispatches
+gpu-host: the GPU: 30724 backboardd: 30 command buffers in 1.01 s, 751.6 ms of the GPU's time (longest 51.9); posted 29 (284 KiB): 86 render passes, 1696 draws, 1 blit and 1 compute encoders, 1 dispatches
+gpu-host: the GPU: 30724 backboardd: 23 command buffers in 1.05 s, 936.5 ms of the GPU's time (longest 56.5); posted 23 (335 KiB): 84 render passes, 2079 draws, 1 blit and 9 compute encoders, 9 dispatches
+gpu-host: the GPU: 30724 backboardd: 23 command buffers in 1.04 s, 969.2 ms of the GPU's time (longest 52.2); posted 22 (342 KiB): 99 render passes, 2080 draws, 0 blit and 7 compute encoders, 7 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 22 completions over a 1.1 s window, the GPU ran 928.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 11 ms, max 11 ms, mean 1 ms
+gpu-host: the GPU: 30724 backboardd: 22 command buffers in 1.06 s, 816.7 ms of the GPU's time (longest 60.9); posted 22 (284 KiB): 86 render passes, 1697 draws, 2 blit and 5 compute encoders, 5 dispatches
+gpu-host: the GPU: 30724 backboardd: 22 command buffers in 1.03 s, 1020.0 ms of the GPU's time (longest 61.4); posted 22 (315 KiB): 60 render passes, 2042 draws, 0 blit and 11 compute encoders, 11 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 23 completions over a 1.0 s window, the GPU ran 926.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: the GPU: 30724 backboardd: 24 command buffers in 1.02 s, 952.1 ms of the GPU's time (longest 52.0); posted 24 (381 KiB): 125 render passes, 2258 draws, 1 blit and 2 compute encoders, 2 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 30724 backboardd: 22 completions over a 1.0 s window, the GPU ran 940.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 30724 backboardd: 24 command buffers in 1.03 s, 990.3 ms of the GPU's time (longest 56.3); posted 24 (358 KiB): 99 render passes, 2184 draws, 1 blit and 10 compute encoders, 10 dispatches
+=== g5 ===
+g76-probe: PanVK ICD interface 5, entry point available
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: wire 3, region 1024 MiB, features 0x35a8b7bb9fffba87 ext 0x2d, taken 0x4000000, device info version 3
+gpu-host: the display: the app shows it
+gpu-host: client 1 opened (2780 backboardd)
+gpu-host: client 1: context 1 at unit 0 (1 units)
+gpu-host: client 2 opened (2770 SpringBoard)
+gpu-host: client 2: context 3 at unit 1 (1 units)
+gpu-host: client 3: context 4 at unit 2 (1 units)
+gpu-host: client 4: context 5 at unit 3 (1 units)
+gpu-host: client 5: context 6 at unit 4 (1 units)
+gpu-host: the display: the app shows it
+gpu-host: SIGTERM: quiescing, then exiting
+reims-vgpu: rt-diag pipelines: 76 created; finished 71 (69.9 ms); first-use waits 5 (0.3 ms, longest 0.1 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 3 (0.2 ms, longest 0.1 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+gpu-host: quiesced (not clean)
+gpu-host: the display: 4 frames to the app in 6.48 s (4 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 1 frames to the app in 22.25 s (2 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 9 frames to the app in 1.37 s (8 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 3 frames to the app in 1.70 s (3 presents asked, 3 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 1 frames to the app in 46.53 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 1 held)
+gpu-host: the GPU: 2780 backboardd: 26 command buffers in 1.05 s, 884.1 ms of the GPU's time (longest 73.1); posted 26 (229 KiB): 47 render passes, 1444 draws, 11 blit and 7 compute encoders, 7 dispatches
+gpu-host: the display: 14 frames to the app in 1.05 s (14 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 19 frames to the app in 1.01 s (19 presents asked, 19 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 22 command buffers in 1.00 s, 885.3 ms of the GPU's time (longest 50.0); posted 22 (336 KiB): 111 render passes, 1973 draws, 2 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 19 frames to the app in 1.03 s (19 presents asked, 19 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 21 command buffers in 1.01 s, 871.5 ms of the GPU's time (longest 54.5); posted 21 (288 KiB): 62 render passes, 1830 draws, 2 blit and 11 compute encoders, 11 dispatches
+gpu-host: the GPU: 2780 backboardd: 28 command buffers in 1.01 s, 684.8 ms of the GPU's time (longest 49.8); posted 28 (241 KiB): 77 render passes, 1383 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 29 frames to the app in 1.13 s (29 presents asked, 29 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 24 frames to the app in 1.08 s (23 presents asked, 24 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 12 frames to the app in 1.03 s (13 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 17 command buffers in 1.06 s, 994.3 ms of the GPU's time (longest 73.5); posted 16 (222 KiB): 47 render passes, 1409 draws, 1 blit and 8 compute encoders, 8 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2780 backboardd: 17 completions over a 1.0 s window, the GPU ran 901.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 0 ms
+gpu-host: the display: 17 frames to the app in 1.04 s (17 presents asked, 17 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 20 command buffers in 1.02 s, 856.8 ms of the GPU's time (longest 61.9); posted 21 (324 KiB): 99 render passes, 1932 draws, 1 blit and 1 compute encoders, 1 dispatches
+gpu-host: the display: 18 frames to the app in 1.01 s (18 presents asked, 18 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 21 command buffers in 1.02 s, 891.3 ms of the GPU's time (longest 54.5); posted 21 (285 KiB): 62 render passes, 1803 draws, 2 blit and 11 compute encoders, 11 dispatches
+gpu-host: the display: 21 frames to the app in 1.11 s (20 presents asked, 21 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 29 frames to the app in 1.01 s (29 presents asked, 29 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the display: 11 frames to the app in 1.12 s (12 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 16 command buffers in 1.04 s, 732.6 ms of the GPU's time (longest 72.3); posted 18 (239 KiB): 70 render passes, 1430 draws, 0 blit and 4 compute encoders, 4 dispatches
+gpu-host: the display: 18 frames to the app in 1.04 s (18 presents asked, 18 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 21 command buffers in 1.02 s, 934.5 ms of the GPU's time (longest 54.2); posted 21 (327 KiB): 98 render passes, 1951 draws, 1 blit and 4 compute encoders, 4 dispatches
+gpu-host: the display: 18 frames to the app in 1.04 s (18 presents asked, 18 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 2780 backboardd: 16 completions over a 1.0 s window, the GPU ran 919.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 2780 backboardd: 17 command buffers in 1.02 s, 950.6 ms of the GPU's time (longest 69.4); posted 17 (239 KiB): 40 render passes, 1585 draws, 0 blit and 8 compute encoders, 8 dispatches
+gpu-host: the display: 18 frames to the app in 1.05 s (18 presents asked, 18 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 2780 backboardd: 22 command buffers in 1.02 s, 563.5 ms of the GPU's time (longest 50.0); posted 20 (204 KiB): 82 render passes, 1092 draws, 1 blit and 0 compute encoders, 0 dispatches
